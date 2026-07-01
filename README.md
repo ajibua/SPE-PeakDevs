@@ -66,7 +66,7 @@ We evaluated **HistGradientBoosting** and **RandomForest** classifiers using 5-F
 | Model                    |    CV Accuracy     |    CV F1-Score     |    CV Precision    |     CV Recall      |
 | :----------------------- | :----------------: | :----------------: | :----------------: | :----------------: |
 | **Random Forest**        | **83.57% ± 0.70%** | **68.77% ± 1.85%** | **72.86% ± 2.34%** | **65.30% ± 3.83%** |
-| **HistGradientBoosting** |   83.07% ± 1.01%   |   68.48% ± 1.74%   |   70.97% ± 2.78%   |   66.26% ± 2.38%   |
+| **HistGradientBoosting** | **83.07% ± 1.01%** | **68.48% ± 1.74%** | **70.97% ± 2.78%** | **66.26% ± 2.38%** |
 
 - **Final Model choice:** Random Forest was chosen for final test set predictions because of its higher accuracy, precision, and robustness.
 - **Physical Validation:** We verified that 100% of Shale records in the test set were predicted with `0` oil presence, confirming the model honors subsurface physical constraints.
@@ -92,8 +92,8 @@ We evaluated **HistGradientBoosting** and **RandomForest** classifiers using 5-F
 
 1. Clone the repository and navigate to the project directory:
    ```bash
-   git clone https://github.com/yourusername/spe-datathon-2026.git
-   cd spe-datathon-2026
+   git clone https://github.com/your-username/SPE-PeakDevs.git
+   cd SPE-PeakDevs
    ```
 2. Install dependencies:
    ```bash
